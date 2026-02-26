@@ -26,7 +26,9 @@ public class StorageService {
             if (imageData != null) {
 
                 return "file Uploaded Successfully" + file.getOriginalFilename();
+
             }
+        System.out.println("Image upload feature branch working");
             return null;
 
         }
